@@ -7,17 +7,20 @@ GoodSeeds, a GoodReads clone, is a website for users to keep track of the plants
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like creating their own garden, adding plants to a garden, or commenting on other plants).
-* Logged in users are directed to their profile page which displays their garden which displays their plants.
-* Logged out users are directed to a page displaying the homepage.
+* Logged in users are directed to their garden which displays their plants.
+* Logged out users are directed to a page displaying the homepage, where they can log in or see popular plants.
 
 ## 2. Gardens
-* Logged in users can add create new gardens.
+* Logged in users can create new collections of plants called gardens.
 * All users can view another user's gardens.
+* Logged in users can add/delete plants in their own gardens.
+* Logged in users can sort their gardens alphabetically or by date.
 
 ## 3. Plants
 
 * Logged in users can add plants to their garden.
-* Logged in users can delete their own plants.
+* Plants have their own page, with a description, photo, tags and comments.
+* Logged in users can edit or delete their own plants.
 * All users can view another user's plants.
 
 ## 4. Comments
