@@ -36,10 +36,10 @@ GoodSeeds, a GoodReads clone, is a website for users to keep track of the plants
 * Logged in users can remove their own like from plants and comments.
 * Logged in users can see how many users have liked a comment or plant.
 
-## 6. Tags
+## 6. Status
 
-* Logged in users can add tags to their plants.
-* Logged in users can click on tags to view a list of recent plants that contain that tag.
+* Logged in users can assign a status (e.g. owned, wishlist, killed) to their plants.
+* Logged in users can view a list of their plants grouped by that status.
 
 ## 7. Production README
 
@@ -56,6 +56,6 @@ GoodSeeds, a GoodReads clone, is a website for users to keep track of the plants
 
 ## 9. Bonus Features
 
-* Display a list of recent commonly used tags.
+* Users can add tags to their plants and search by tag to view a list of plants with that tag.
 * Users can rate plants by 3 attributes (easiness to maintain, beauty, longevity).
 * Users can search for other plants by name and color and ratings.
