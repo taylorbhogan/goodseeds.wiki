@@ -1,4 +1,4 @@
-# MVP List
+# Feature List
 
 GoodSeeds, a GoodReads clone, is a website for users to keep track of the plants in their home and be inspired by fellow plant owners.
 
