@@ -74,7 +74,6 @@
   * When I create an account, a shelf is automatically created for me
   * When I'm on the `/users/:id/shelf/` page:
     * I can sort and view my plants based on their status of currently owned or wishlist
-      *
 
 ## Reviews
 * As a logged in user, I want to be able to view or add reviews for the associated plant
@@ -87,7 +86,6 @@
   * When I'm on the `/users/:id/shelf/` page:
     * I can view comments for the user's shelf
     * I can add comments for the user's shelf
-
 
 ## BONUS - Will flesh out later if we decide to add these
 ### Tags
