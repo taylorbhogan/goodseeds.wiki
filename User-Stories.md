@@ -61,19 +61,21 @@
 
 ### Updating Plants
 * As a logged in user, I want to be able to edit my plant's status by clicking a Status button associated with the plant anywhere that plant appears.
-  * When I'm on the `/users/:id/shelf/` page:
-    * I can click "Status" to change whether this plant is currently in my shelf or in my wishlist
+  * When I'm on the `/users/:id/shelves/:id/` page:
+    * I can click a dropdown of my shelves and add it to any of those options
 
 ### Removing Plants
 * As a logged in user, I want to be able to remove my plants by clicking a Remove button associated with the plant on my shelf
-  * When I'm on the `/users/:id/shelf/` page:
-    * I can click "Remove" to permanently remove a plant I have added to my shelf
+  * When I'm on the `/users/:id/shelves/:id/` page:
+    * I can click "Remove" to remove a plant I have added to my shelf
 
 ## Shelves
 * As a logged in user, I want to be able to view my plants
-  * When I create an account, a shelf is automatically created for me
-  * When I'm on the `/users/:id/shelf/` page:
-    * I can sort and view my plants based on their status of currently owned or wishlist
+  * When I'm on the `/users/:id/shelves/new-shelf` page:
+    * I can create and name a new shelf
+      * So that I can categorize my plants
+  * When I'm on the `/users/:id/shelves/:id` page:
+    * I can view my plants based on the shelf name/category
 
 ## Reviews
 * As a logged in user, I want to be able to view or add reviews for the associated plant
