@@ -14,6 +14,7 @@
 
 * index on `email, unique: true`
 
+
 ## `shelves`
 
 | column name | data type | details               |
@@ -39,6 +40,7 @@
 * `userId` references `users` table
 * `shelfId` references `shelves` table
 
+
 ## `plants`
 
 | column name   | data type | details                        |
@@ -47,6 +49,7 @@
 | name          | string    | not null                       |
 | scientificName| string    | not null                       |
 | imgUrl        | string    |                                |
+
 
 ## `plantsToShelves`
 
@@ -58,6 +61,7 @@
 
 * `plantId` references `plants` table
 * `shelfId` references `shelves` table
+
 
 ## `reviews`
 
@@ -72,12 +76,14 @@
 * `plantId` references `plants` table
 * `shelfId` references `shelves` table
 
+
 ## `tags`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | tagName       | string    | not null                       |
+
 
 ## `tagsToPlants`
 
