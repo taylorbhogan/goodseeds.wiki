@@ -7,6 +7,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user may create or delete one of their own comments, adding or removing it from the list of visible comments without causing a refresh/redirect.
 
   * `DELETE /api/comments/:id`
+  * `PUT /api/comments/:id`
   * `POST /api/comments/:id`
 
 ## Likes
