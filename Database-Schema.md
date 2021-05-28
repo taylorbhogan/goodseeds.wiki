@@ -70,8 +70,10 @@
 | rating        | int       | not null              |
 | reviewText    | string    |                       |
 | plantId       | integer   | not null, foreign key |
+| userId        | integer   | not null, foreign key |
 
 * `plantId` references `plants` table
+* `userId` references `users` table
 
 
 ## `tags`
