@@ -47,7 +47,7 @@
 | id            | integer   | not null, primary key          |
 | name          | string    | not null                       |
 | scientificName| string    | not null                       |
-| imgUrl        | string    |                                |
+| imgUrl        | string    | not null                               |
 
 
 ## `plantsToShelves`
