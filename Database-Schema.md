@@ -8,11 +8,10 @@
 |--------------|-----------|---------------------------|
 | id           | integer   | not null, primary key     |
 | name         | string    | not null,                 |
-| email        | string    | not null, indexed, unique |
+| email        | string    | not null, unique          |
 | imgUrl       | string    |                           |
 | hashPassword | string    | not null                  |
 
-* index on `email, unique: true`
 
 
 ## `shelves`
