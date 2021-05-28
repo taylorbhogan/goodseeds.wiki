@@ -4,53 +4,88 @@
 
 ## `users`
 
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| username    | string    | not null,                 |
-| email       | string    | not null, indexed, unique |
-| created_at  | datetime  | not null                  |
-| updated-at  | datetime  | not null                  |
+| column name  | data type | details                   |
+|--------------|-----------|---------------------------|
+| id           | integer   | not null, primary key     |
+| name         | string    | not null,                 |
+| email        | string    | not null, indexed, unique |
+| imgUrl       | string    |                           |
+| hashPassword | string    | not null                  |
 
 * index on `email, unique: true`
 
-## `fauxtweets`
+## `shelves`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| content     | string    | not null              |
 | userId      | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| name        | string    | not null              |
 
 * `userId` references `users` table
 
-## `fauxcomments`
+
+## `comments`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| content       | string    | not null              |
+| commentText   | string    | not null              |
 | userId        | integer   | not null, foreign key |
-| fauxCommentId | integer   | not null, foreign key |
+| shelfId       | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| likeCount     | integer   | not null              |
 
 * `userId` references `users` table
-* `fauxCommentId` references `fauxcomments` table
+* `shelfId` references `shelves` table
 
-## `fauxlikes`
+## `plants`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| userId        | integer   | not null, indexed, foreign key |
-| fauxTweetId   | integer   | indexed, foreign key           |
-| fauxCommentId | integer   | indexed, foreign key           |
+| name          | string    | not null                       |
+| scientificName| string    | not null                       |
+| imgUrl        | string    |                                |
 
-* `userId` references `users` table
-* `fauxTweetId` references `fauxtweets` table
-* `fauxCommentId` references `fauxcomments` table
-* Unique index on `[userId, fauxTweetId]`
-* Unique index on `[userId, fauxCommentId]`
+## `plantsToShelves`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| plantId       | integer   | not null, foreign key |
+| shelfId       | integer   | not null, foreign key |
+
+* `plantId` references `plants` table
+* `shelfId` references `shelves` table
+
+## `reviews`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| rating        | int       | not null              |
+| reviewText    | string    |                       |
+| plantId       | integer   | not null, foreign key |
+| shelfId       | integer   | not null, foreign key |
+
+* `plantId` references `plants` table
+* `shelfId` references `shelves` table
+
+## `tags`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| tagName       | string    | not null                       |
+
+## `tagsToPlants`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| plantId       | integer   | not null, foreign key |
+| tagId         | integer   | not null, foreign key |
+
+* `plantId` references `plants` table
+* `tagId` references `tags` table
