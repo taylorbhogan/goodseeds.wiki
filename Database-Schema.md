@@ -9,7 +9,7 @@
 | id           | integer   | not null, primary key     |
 | name         | string    | not null,                 |
 | email        | string    | not null, unique          |
-| imgUrl       | string    |                           |
+| imgUrl       | string    | not null                  |
 | hashPassword | string    | not null                  |
 
 
