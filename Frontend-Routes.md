@@ -35,7 +35,6 @@ This page displays a list of all of the plants in our database, as well as a nav
 This page displays an individual plant with associated reviews, likes and tags, as well as a navigation bar with login/signup, logout, "My Account" buttons. If the user is logged in, they can click a dropdown to add the plant to their shelf. Has a button called "Write a review" that links to `/plants/:id/reviews/:id`.
 
 * `GET /plants/:id`
-* `POST /plants/:id`
 
 ## `/plants/:id/reviews/:id`
 
@@ -56,23 +55,21 @@ This page displays an individual user's account info, as well as a button to upd
 
 * `GET /users/:id`
 * `DELETE /users/:id`
-* `PATCH /users/:id`
+* `PATCH /users/:id` (refresh)
 
 ## `users/:id/shelves`
 
 This page displays a list of the names of a user's shelves. It allows you to create or delete a shelf only if you are the owner of that shelf. It also allows you to navigate to a specific shelf using `users/:id/shelves/:id`
 
 * `GET /users/:id/shelves`
-* `POST /users/:id/shelves`
-* `DELETE /users/:id/shelves`
+* `POST /users/:id/shelves` (refresh)
+* `DELETE /users/:id/shelves` (refresh)
 
 ## `users/:id/shelves/:id`
 
 This page displays all the plants on this shelf. You can delete a plant from the shelf if you are the owner of the shelf. This page also displays and allows users to add comments on the shelf. If you click on the plant, it will redirect you to that `/plants/:id` page for that plant.
 
 * `GET /users/:id/shelves/:id`
-* `POST /users/:id/shelves/:id`
-* `DELETE /users/:id/shelves/:id`
 
 ## `/tags` (bonus)
 
