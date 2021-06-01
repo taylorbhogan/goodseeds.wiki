@@ -4,15 +4,15 @@
 
 ## `users`
 
-| column name  | data type | details                   |
-|--------------|-----------|---------------------------|
-| id           | integer   | not null, primary key     |
-| username     | string    | not null                  |
-| firstName    | string    | not null                  |
-| lastName     | string    | not null                  |
-| email        | string    | not null, unique          |
-| imgUrl       | string    | not null                  |
-| hashPassword | string    | not null                  |
+| column name  | data type  | details                   |
+|--------------|------------|---------------------------|
+| id           | integer    | not null, primary key     |
+| username     | string(50) | not null, unique          |
+| firstName    | string(50) | not null                  |
+| lastName     | string(50) | not null                  |
+| email        | string(255)| not null, unique          |
+| imgUrl       | string     | not null                  |
+| hashPassword | string     | not null                  |
 
 
 
