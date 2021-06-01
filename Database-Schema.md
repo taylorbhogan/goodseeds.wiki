@@ -7,7 +7,9 @@
 | column name  | data type | details                   |
 |--------------|-----------|---------------------------|
 | id           | integer   | not null, primary key     |
-| name         | string    | not null,                 |
+| username     | string    | not null                  |
+| firstName    | string    | not null                  |
+| lastName     | string    | not null                  |
 | email        | string    | not null, unique          |
 | imgUrl       | string    | not null                  |
 | hashPassword | string    | not null                  |
