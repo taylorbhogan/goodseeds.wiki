@@ -59,3 +59,8 @@ GoodSeeds, a GoodReads clone, is a website for users to keep track of the plants
 * Users can add tags to their plants and search by tag to view a list of plants with that tag.
 * Users can rate plants by 3 attributes (easiness to maintain, beauty, longevity).
 * Users can search for other plants by name and color and ratings.
+
+## 10. Back Burner
+
+* Scrolling and/or random plant images on home page
+* On a user's shelf list, adding plant image next to each shelf
