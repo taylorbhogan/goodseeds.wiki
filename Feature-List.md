@@ -7,7 +7,7 @@ GoodSeeds, a GoodReads clone, is a website for users to keep track of the plants
 * Users can sign up, log in, log out, and delete their own account.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like creating their own shelves, adding plants to a shelf, commenting on plants, or seeing other users).
-* Logged in users are directed to their shelf which displays their plants.
+* Logged in users are directed to a beautiful splash page.
 * Logged out users are directed to a splash page where they can create an account, log in, or log in as a demo user.
 
 ## 2. Shelves
@@ -22,6 +22,7 @@ GoodSeeds, a GoodReads clone, is a website for users to keep track of the plants
 * Plants have their own individual page, with a description, photo, tags and comments.
 * Logged in users can edit or delete their own plants.
 * Logged in users can view another user's plants.
+* Logged out users can view the plants page and an individual plant's page, but cannot interact with elements (adding to shelves, reviews, etc.)
 
 ## 4. Comments
 
