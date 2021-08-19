@@ -96,3 +96,95 @@
 
 * `plantId` references `plants` table
 * `tagId` references `tags` table
+
+```
+// Creating tables 
+Table users { 
+id int [pk, increment] // auto-increment 
+email varchar
+username varchar
+firstName varchar
+lastName varchar
+hashedPassword varchar 
+imgUrl varchar
+createdAt timestamp 
+updatedAt timestamp
+
+}
+
+Table shelves { 
+id int [pk, increment] // auto-increment 
+name varchar
+userId int 
+createdAt timestamp 
+updatedAt timestamp 
+  
+}
+
+Table comments { 
+id int [pk, increment] // auto-increment 
+commentText varchar
+userId int
+shelfId int
+likeCount int
+createdAt timestamp 
+updatedAt timestamp 
+  
+}
+
+Table plants { 
+id int [pk, increment] // auto-increment 
+name varchar
+scientificName varchar
+imgUrl varchar 
+createdAt timestamp 
+updatedAt timestamp 
+  
+}
+
+
+Table plantsToShelves { 
+id int [pk, increment] // auto-increment 
+plantId int
+shelfId int
+}
+
+Table reviews { 
+id int [pk, increment] // auto-increment 
+rating int
+reviewText varchar
+plantId int
+userId int
+name varchar
+createdAt timestamp 
+updatedAt timestamp 
+  
+}
+
+Table tags { 
+id int [pk, increment] // auto-increment 
+tagName varchar
+}
+
+// Users to boards (many to many)
+Table tagsToPlants {
+  id int [pk, increment] // auto-increment 
+  plantId int
+  tagId int
+}
+
+// Creating references 
+// You can also define relaionship separately 
+// > many-to-one; < one-to-many; - one-to-one 
+
+
+Ref: shelves.userId > users.id
+Ref: comments.userId > users.id
+Ref: comments.userId > shelves.id
+Ref: plantsToShelves.plantId > plants.id
+Ref: plantsToShelves.shelfId > shelves.id
+Ref: reviews.plantId > plants.id
+Ref: reviews.userId > users.id
+Ref: tagsToPlants.plantId > plants.id
+Ref: tagsToPlants.tagId > tags.id
+```
