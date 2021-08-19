@@ -1,4 +1,4 @@
-[GoodSeeds database](https://dbdiagram.io/d/60b020b6b29a09603d16e48b)
+[GoodSeeds database](https://dbdiagram.io/d/610078502ecb310fc3b29d18)
 
 # **Database Schema**
 
